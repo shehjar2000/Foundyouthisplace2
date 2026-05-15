@@ -1,0 +1,8 @@
+{
+  "name": "Found You This Place",
+  "description": "A curated editorial travel discovery platform for modern nomads, featuring sun-drenched guides and boutique spot selections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
